@@ -1,11 +1,9 @@
 # z3-cdn
-CDN for source files
 
-# jsDelivr
+Use this repo/GitHub pages site as a CDN for z3-solver in the browser.
 
-https://cdn.jsdelivr.net/gh/matthewoestreich/z3-cdn/cdn/
+# CDN URLs
 
-# statically.io
-
-`z3-built.js` : https://cdn.statically.io/gh/matthewoestreich/z3-cdn/main/cdn/z3-built.js
-`z3-built.wasm` : https://cdn.statically.io/gh/matthewoestreich/z3-cdn/main/cdn/z3-built.wasm
+`z3-built.js` : https://matthewoestreich.github.io/z3-cdn/z3-built.js
+`z3-built.wasm` : https://matthewoestreich.github.io/z3-cdn/z3-built.wasm
+`coi.serviceworker.js` : https://matthewoestreich.github.io/z3-cdn/coi.serviceworker.js
